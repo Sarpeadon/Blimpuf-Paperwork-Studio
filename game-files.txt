@@ -1,0 +1,135 @@
+# game-files.txt
+# The game files Blimpuf Paperwork Studio needs, one repo path per line. Sync-BlimpufAssets.ps1
+# downloads exactly these (plus the extras described below) instead of the whole repository.
+#
+# Lines that start with # are comments. Blank lines are ignored. Paths are relative to the
+# repository root and use forward slashes.
+#
+# To add a file by hand, add its path on its own line, then run Sync-BlimpufAssets.ps1. The
+# script notices that this list changed and downloads again by itself.
+#
+# What the script also does, so that this list does not have to be perfect:
+#   - It downloads every document (.txt under Resources/Documents/en-US) and every paper texture
+#     (.png under any Interface/Paper folder) it finds, because those sets are small.
+#   - Folder check: it looks at the other prototype (.yml) and locale (.ftl) files that sit in
+#     the same folders as the entries below, and keeps the ones that define printer forms or
+#     paper text. A new printer form added beside an old one is picked up automatically.
+#   - Font definitions: it finds the yml files that declare fonts (named like "fonts.yml"), reads
+#     them, and downloads any font file they name that is not listed here.
+#   - It warns about any entry below that no longer exists in the repo (moved or deleted).
+#
+# Generated 2026-12-14 from the files the Studio used in a full-repo sync.
+
+# ---- Engine fonts (not in this repo) ----
+# Engine fonts live in the RobustToolbox submodule, so they are not downloaded from this repo.
+# The sync script fetches them separately. Listed here as a record only.
+# /EngineFonts/NotoSans/NotoSansMono-Regular.ttf
+
+# ---- Fonts ----
+Resources/Fonts/_Starlight/Copperplate.otf
+Resources/Fonts/_Starlight/Cosmic.otf
+Resources/Fonts/_Starlight/Darktongue.ttf
+Resources/Fonts/_Starlight/DotMatrix/DotMatrix-Bold.otf
+Resources/Fonts/_Starlight/DotMatrix/DotMatrix-BoldItalic.otf
+Resources/Fonts/_Starlight/DotMatrix/DotMatrix-CondensedBold.otf
+Resources/Fonts/_Starlight/DotMatrix/DotMatrix-CondensedBoldItalic.otf
+Resources/Fonts/_Starlight/DotMatrix/DotMatrix-CondensedItalic.otf
+Resources/Fonts/_Starlight/DotMatrix/DotMatrix-CondensedRegular.otf
+Resources/Fonts/_Starlight/DotMatrix/DotMatrixDuo-Bold.otf
+Resources/Fonts/_Starlight/DotMatrix/DotMatrixDuo-BoldItalic.otf
+Resources/Fonts/_Starlight/DotMatrix/DotMatrixDuo-CondensedBold.otf
+Resources/Fonts/_Starlight/DotMatrix/DotMatrixDuo-CondensedBoldItalic.otf
+Resources/Fonts/_Starlight/DotMatrix/DotMatrixDuo-CondensedItalic.otf
+Resources/Fonts/_Starlight/DotMatrix/DotMatrixDuo-CondensedRegular.otf
+Resources/Fonts/_Starlight/DotMatrix/DotMatrixDuo-Italic.otf
+Resources/Fonts/_Starlight/DotMatrix/DotMatrixDuo-Regular.otf
+Resources/Fonts/_Starlight/DotMatrix/DotMatrix-Italic.otf
+Resources/Fonts/_Starlight/DotMatrix/DotMatrix-Regular.otf
+Resources/Fonts/_Starlight/Draconic-modern.otf
+Resources/Fonts/_Starlight/Lagomorphian.ttf
+Resources/Fonts/_Starlight/Lymphatic.ttf
+Resources/Fonts/_Starlight/Mangat.ttf
+Resources/Fonts/_Starlight/Monastery Raid.ttf
+Resources/Fonts/_Starlight/Octatrax.ttf
+Resources/Fonts/_Starlight/RubikBubbles.ttf
+Resources/Fonts/_Starlight/Scratch.ttf
+Resources/Fonts/_Starlight/Signature.ttf
+Resources/Fonts/_Starlight/Squeakish.otf
+Resources/Fonts/Animal Silence.otf
+Resources/Fonts/Boxfont-round/Boxfont Round.ttf
+Resources/Fonts/NotoSans/NotoSans-Bold.ttf
+Resources/Fonts/NotoSans/NotoSans-BoldItalic.ttf
+Resources/Fonts/NotoSans/NotoSans-Italic.ttf
+Resources/Fonts/NotoSans/NotoSans-Regular.ttf
+Resources/Fonts/NotoSansDisplay/NotoSansDisplay-Bold.ttf
+Resources/Fonts/NotoSansDisplay/NotoSansDisplay-BoldItalic.ttf
+Resources/Fonts/NotoSansDisplay/NotoSansDisplay-Italic.ttf
+Resources/Fonts/NotoSansDisplay/NotoSansDisplay-Regular.ttf
+
+# ---- Locale (printer forms and paper labels) ----
+Resources/Locale/en-US/_Starlight/paper/doc-printer.ftl
+Resources/Locale/en-US/_Starlight/paper/events.ftl
+Resources/Locale/en-US/_Starlight/paper/paper-component.ftl
+Resources/Locale/en-US/paper/paper-component.ftl
+
+# ---- Prototypes (printer forms and document names) ----
+Resources/Prototypes/_Starlight/Admeme/MedTak/Entities/Objects/documents.yml
+Resources/Prototypes/_Starlight/Catalog/Fills/Paper/documents.yml
+Resources/Prototypes/_Starlight/Entities/Objects/Specific/Documents/documents.yml
+
+# ---- Paper textures ----
+Resources/Textures/_Starlight/Admeme/MedTak/Interface/Paper/paper_heading_medtak_logo.svg.96dpi.png
+Resources/Textures/_Starlight/Interface/Paper/paper_background_dark.svg.96dpi.png
+Resources/Textures/_Starlight/Interface/Paper/paper_heading_fine.svg.96dpi.png
+Resources/Textures/_Starlight/Interface/Paper/paper_heading_nt_cc_logos.svg.96dpi.png
+Resources/Textures/Interface/Paper/AcquisitionSlips/barcode.svg.192dpi.png
+Resources/Textures/Interface/Paper/AcquisitionSlips/cargo.svg.192dpi.png
+Resources/Textures/Interface/Paper/AcquisitionSlips/engineering.svg.192dpi.png
+Resources/Textures/Interface/Paper/AcquisitionSlips/medical.svg.192dpi.png
+Resources/Textures/Interface/Paper/AcquisitionSlips/science.svg.192dpi.png
+Resources/Textures/Interface/Paper/AcquisitionSlips/security.svg.192dpi.png
+Resources/Textures/Interface/Paper/AcquisitionSlips/service.svg.192dpi.png
+Resources/Textures/Interface/Paper/paper_background_blood_red.svg.96dpi.png
+Resources/Textures/Interface/Paper/paper_background_book.svg.96dpi.png
+Resources/Textures/Interface/Paper/paper_background_default.svg.96dpi.png
+Resources/Textures/Interface/Paper/paper_background_dotmatrix.svg.96dpi.png
+Resources/Textures/Interface/Paper/paper_background_perforated.svg.96dpi.png
+Resources/Textures/Interface/Paper/paper_content_dotmatrix.svg.96dpi.png
+Resources/Textures/Interface/Paper/paper_content_lined.svg.96dpi.png
+Resources/Textures/Interface/Paper/paper_heading_artifact_analyzer.svg.96dpi.png
+Resources/Textures/Interface/Paper/paper_heading_captains_thoughts.svg.96dpi.png
+Resources/Textures/Interface/Paper/paper_heading_cargo_invoice.svg.96dpi.png
+Resources/Textures/Interface/Paper/paper_heading_forensic_scanner.svg.96dpi.png
+Resources/Textures/Interface/Paper/paper_heading_nanotask.svg.96dpi.png
+Resources/Textures/Interface/Paper/paper_heading_postage_stamp.svg.96dpi.png
+Resources/Textures/Interface/Paper/paper_heading_syndicate_logo.svg.96dpi.png
+Resources/Textures/Interface/Paper/paper_heading_virus.svg.96dpi.png
+Resources/Textures/Interface/Paper/paper_stamp_border.svg.96dpi.png
+
+# ---- Documents ----
+Resources/Documents/en-US/_Starlight/Briefings/brief_sec_Lings.txt
+Resources/Documents/en-US/_Starlight/Briefings/brief_sec_Revs.txt
+Resources/Documents/en-US/_Starlight/Briefings/brief_sec_Syndicate.txt
+Resources/Documents/en-US/_Starlight/Briefings/brief_sec_Vampires.txt
+Resources/Documents/en-US/_Starlight/Briefings/brief_sec_Wizard.txt
+Resources/Documents/en-US/_Starlight/Briefings/brief_sec_Xorgs.txt
+Resources/Documents/en-US/_Starlight/classified/classified_corporate_document_abductors.txt
+Resources/Documents/en-US/_Starlight/classified/classified_corporate_document_cosmic_cult.txt
+Resources/Documents/en-US/_Starlight/classified/classified_corporate_document_decimus.txt
+Resources/Documents/en-US/_Starlight/classified/classified_corporate_document_ninjas.txt
+Resources/Documents/en-US/_Starlight/classified/classified_corporate_document_nukies.txt
+Resources/Documents/en-US/_Starlight/classified/classified_corporate_document_romerol.txt
+Resources/Documents/en-US/_Starlight/classified/classified_criminal_document_arc.txt
+Resources/Documents/en-US/_Starlight/classified/classified_criminal_document_comitas.txt
+Resources/Documents/en-US/_Starlight/classified/classified_criminal_document_self.txt
+Resources/Documents/en-US/_Starlight/classified/classified_criminal_document_tiger_cooperative.txt
+Resources/Documents/en-US/_Starlight/classified/classified_secure_document_revolutionaries.txt
+Resources/Documents/en-US/_Starlight/classified/classified_secure_document_vampires.txt
+Resources/Documents/en-US/_Starlight/classified/classified_secure_document_wizards.txt
+Resources/Documents/en-US/_Starlight/classified/classified_secure_document_xenoborgs.txt
+Resources/Documents/en-US/_Starlight/MedTak/medtak-contract.txt
+Resources/Documents/en-US/_Starlight/MedTak/medtak-correspondence.txt
+Resources/Documents/en-US/_Starlight/MedTak/medtak-invoice.txt
+Resources/Documents/en-US/_Starlight/MedTak/medtak-report.txt
+Resources/Documents/en-US/_Starlight/sub_folder/test_document_2.txt
+Resources/Documents/en-US/_Starlight/test_document_1.txt
